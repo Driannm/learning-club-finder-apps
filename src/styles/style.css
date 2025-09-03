@@ -60,10 +60,18 @@ main {
 }
 
 /* Search bar */
+<<<<<<< HEAD
+=======
+.search-bar-container {
+  display: inline;
+}
+
+>>>>>>> c0a65af (chore: initial commit for Club Finder App project)
 .floating-form {
   background-color: white;
   padding: 16px;
   border-radius: 5px;
+<<<<<<< HEAD
   box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.2);
   position: sticky;
   top: 10px;
@@ -71,6 +79,13 @@ main {
 
 .search-bar-container {
   display: inline;
+=======
+
+  position: sticky;
+  top: 10px;
+
+  box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.2);
+>>>>>>> c0a65af (chore: initial commit for Club Finder App project)
 }
 
 .search-form {
@@ -95,18 +110,27 @@ main {
   border-block-start: none;
   border-block-end: 1px solid cornflowerblue;
 
+<<<<<<< HEAD
   font-size: 1em;
+=======
+  font-size: 1rem;
+>>>>>>> c0a65af (chore: initial commit for Club Finder App project)
 }
 
 .search-form .form-group input:focus-visible {
   outline: 0;
 }
+<<<<<<< HEAD
+=======
+
+>>>>>>> c0a65af (chore: initial commit for Club Finder App project)
 .search-form .form-group label {
   line-height: 60px;
   font-size: 1em;
   font-weight: 700;
   text-transform: uppercase;
   color: cornflowerblue;
+<<<<<<< HEAD
   white-space: nowrap;
   position: absolute;
   top: 0;
@@ -115,10 +139,29 @@ main {
   pointer-events: none;
   transition: 150ms all ease-in-out;
 }
+=======
+
+  white-space: nowrap;
+
+  position: absolute;
+  top: 0;
+  left: 20px;
+
+  user-select: none;
+  pointer-events: none;
+
+  transition: 150ms all ease-in-out;
+}
+
+>>>>>>> c0a65af (chore: initial commit for Club Finder App project)
 .search-form .form-group input:focus-visible ~ label,
 .search-form .form-group input:valid ~ label {
   left: 10px;
   top: -16px;
+<<<<<<< HEAD
+=======
+
+>>>>>>> c0a65af (chore: initial commit for Club Finder App project)
   font-size: 0.8em;
 }
 
@@ -139,9 +182,17 @@ main {
 .search-form button:hover {
   background-color: #4485ff;
 }
+<<<<<<< HEAD
 .search-form button:active {
   background-color: #6c9aee;
 }
+=======
+
+.search-form button:active {
+  background-color: #6c9aee;
+}
+/* Search bar */
+>>>>>>> c0a65af (chore: initial commit for Club Finder App project)
 
 .club-list-container {
   margin-block-start: 32px;
@@ -150,6 +201,10 @@ main {
 .club-list .list {
   display: grid;
   grid-template-columns: 1fr 1fr;
+<<<<<<< HEAD
+=======
+
+>>>>>>> c0a65af (chore: initial commit for Club Finder App project)
   gap: 16px;
 }
 
